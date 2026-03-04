@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Sara Mathai 👋
 
-<!--
-**SaraMathai-NU/SaraMathai-NU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master's Student – Data Analytics (Applied Machine Intelligence)  
+🏫 Northeastern University  
+📍 Vancouver, Canada  
 
-Here are some ideas to get you started:
+## About Me
+I am currently pursuing a **Master’s in Data Analytics at Northeastern University**, specializing in **Applied Machine Intelligence**.  My interests include **machine learning, data analytics, enterprise risk analysis, and technology-driven decision making**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+### Data Analytics & Machine Intelligence
+- Python
+- Machine Learning
+- Data Analysis
+- Statistical Analysis
+- Data Visualization
+- SQL
+
+### Risk & Business Analysis
+- Risk Analysis
+- Enterprise Risk Management (ERM)
+- SWOT Analysis
+- Key Risk Indicators (KRI)
+- Strategic Risk Assessment
+
+### IT Service Management
+- ITIL Framework
+- Incident Management
+- Change Management
+- Service Operations
+- IT Operations Support
+
+### Tools & Technologies
+- Power BI
+- ServiceNow
+- Remedy
+- Qradar
+- Excel
+- Python (Pandas, NumPy)
+- Git & GitHub
+## Connect with me
+LinkedIn: https://www.linkedin.com/in/sara-mathai/
